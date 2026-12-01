@@ -539,6 +539,12 @@
 			"holiday": true
 		},
 		{
+			"name": "Christmas 2026",
+			"artist": "claration",
+			"file": "icons/clientmods/vencord/christmas2026.png",
+			"holiday": true
+		},
+		{
 			"name": "German",
 			"artist": "paige",
 			"file": "icons/clientmods/vencord/german.png"
