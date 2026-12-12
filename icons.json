@@ -1,6 +1,11 @@
 {
 	"general": [
 		{
+			"name": "8 Bit",
+			"artist": "mwyeow",
+			"file": "icons/general/8bit.png"
+		},
+		{
 			"name": "April Fools 2025",
 			"artist": "stealtech",
 			"file": "icons/general/aprilFools2025.png",
@@ -105,6 +110,16 @@
 			"name": "Mastercord v2",
 			"artist": "zyqunix",
 			"file": "icons/general/mastercordV2.png"
+		},
+		{
+			"name": "Rust Gear",
+			"artist": "benjii",
+			"file": "icons/general/rustgear.png"
+		},
+		{
+			"name": "Vencordish",
+			"artist": "naibuu",
+			"file": "icons/general/vencordish.png"
 		}
 	],
 	"equicord": [
