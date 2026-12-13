@@ -117,9 +117,14 @@
 			"file": "icons/general/rustgear.png"
 		},
 		{
-			"name": "Vencordish",
+			"name": "New Equicord",
 			"artist": "naibuu",
-			"file": "icons/general/vencordish.png"
+			"file": "icons/general/newequicord.png"
+		},
+		{
+			"name": "Giggly Equicord",
+			"artist": "naibuu",
+			"file": "icons/general/gigglyequicord.png"
 		}
 	],
 	"equicord": [
